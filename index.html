@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#184235">
+<title>魔性农场</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preload" href="res/loading42.webp" as="image">
+<link rel="icon" href="data:,">
+<style>
+*{margin:0;box-sizing:border-box;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{overflow:hidden;width:100%;height:100%;overscroll-behavior:none;background:radial-gradient(ellipse at 45% 40%,#38674b,#153e39 50%,#0c242a)}
+body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+canvas{outline:none;-webkit-touch-callout:none;display:block;position:absolute;inset:0;margin:auto;box-shadow:0 0 65px #031d2099}
+#loading{position:absolute;inset:0;margin:auto;width:min(100vw,56.196vh,577px);height:min(100vh,230vw,1327px);pointer-events:none;background:#003f45 url("res/loading42.webp") center top/100% auto no-repeat}
+#loading:not(:empty){height:100%;padding:0 16px;align-content:center;color:white;text-align:center;font:bold 17px "Microsoft YaHei",sans-serif;text-shadow:0 1px 4px #001d29;box-shadow:inset 0 0 0 100vmax #00273499}
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="魔性农场，三网捕鱼与农场经营"></canvas>
+<div id="loading" role="status"></div>
+<script src="farm.js?v=f2b0c9523be3" onerror="document.getElementById('loading').textContent='网络连接失败，请刷新重试'"></script>
+<script>if("serviceWorker" in navigator&&location.protocol==="https:"){window.addEventListener("load",function(){setTimeout(function(){navigator.serviceWorker.register("./offline.js",{scope:"./",updateViaCache:"none"}).catch(function(){})},2500)},{once:true})}</script>
+</body>
+</html>
